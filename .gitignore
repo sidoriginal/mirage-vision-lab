@@ -1,0 +1,11 @@
+node_modules
+dist
+.DS_Store
+*.local
+
+# Fetched by `bun run fetch:assets` before building (Vercel runs it too)
+public/engine
+public/models
+
+# Local UI evidence from development
+screenshots
