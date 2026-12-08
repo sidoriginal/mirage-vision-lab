@@ -96,4 +96,6 @@ No analytics, no telemetry, no network calls during inference — engine and wei
 
 ## License
 
-Application code: no license file is included yet. Model weights and engine are Apache-2.0, © Cactus Compute.
+Application code is released under the [MIT License](LICENSE).
+
+Model weights and engine are Apache-2.0, © Cactus Compute.
